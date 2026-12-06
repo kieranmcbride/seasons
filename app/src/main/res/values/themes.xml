@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.Microseasons" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/washi</item>
+    </style>
+    <color name="washi">#F5F0E6</color>
+    <color name="ic_launcher_background">#F5F0E6</color>
+</resources>

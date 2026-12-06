@@ -1,0 +1,9 @@
+<resources>
+    <!-- Android 12+ always shows a system splash. Make it a plain sheet of washi
+         so it flows straight into the app's own 季節 opening. -->
+    <style name="Theme.Microseasons" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/washi</item>
+        <item name="android:windowSplashScreenBackground">@color/washi</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/splash_blank</item>
+    </style>
+</resources>
